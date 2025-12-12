@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Área de Lazer Telha Branca</title>
+    <meta name="description" content="O lugar ideal para seu evento com conforto e lazer em Ribeirão Preto." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-green': '#205b45',
+              'brand-blue': '#2fa8b5',
+              'brand-beige': '#f4e8d2',
+              'brand-orange': '#d76b29',
+              'brand-dark': '#0f172a',
+              'brand-gray': '#f7f7f7',
+            },
+            fontFamily: {
+              sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+              serif: ['"Playfair Display"', 'serif'],
+              brand: ['"Poppins"', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Garantia de rolagem suave e compensação do header fixo */
+      html {
+        scroll-behavior: smooth;
+      }
+
+      #estrutura,
+      #calendario,
+      #galeria,
+      #localizacao,
+      #depoimentos {
+        scroll-margin-top: 96px;
+      }
+
+      /* Custom scrollbar for horizontal mobile menu */
+      .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .hide-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.556.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/"
+  }
+}
+</script>
+
+</head>
+  <body class="bg-brand-gray text-brand-dark antialiased">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
